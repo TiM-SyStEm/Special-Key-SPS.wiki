@@ -5,7 +5,7 @@
 * [Редактор кода](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Редактор-кода)
 * [Консольный вывод](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Консольный-вывод)
 * [Типы данных](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Типы-данных)
-* (Создание переменных)[https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Создание-переменных]
+* [Создание переменных](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Создание-переменных)
 * [Консольный ввод](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Консольный-ввод)
 * [Конвертация типов данных](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Конвертация-типов-данных)
 * [Bool и пустая переменная](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Bool-и-пустая-переменная)
