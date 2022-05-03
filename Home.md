@@ -20,3 +20,8 @@
 * [Токен Add, добавление файлов](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Токен-Add,-добавление-файлов)
 * [Основной функционал на момент SPS2](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Основной-функционал-на-момент-SPS2)
 * [Обработка ошибок](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Обработка-ошибок)
+## Documentation in English
+* [Start](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Start)
+* [Build from resources](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Build-from-resources)
+* [Install](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Install)
+* []()
