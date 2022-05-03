@@ -24,4 +24,4 @@
 * [Start](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Start)
 * [Build from resources](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Build-from-resources)
 * [Install](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Install)
-* []()
+* [Code editor](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Code-editor)
