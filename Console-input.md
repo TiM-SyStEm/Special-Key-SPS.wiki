@@ -1,10 +1,10 @@
-Most simple that you can write this's `Hello World`. All programmers usually start with Hello World program. In the Special Key output in the console, you can easy make the output, давайте посмотрим на пример кода:
+Most simple that you can write this's `Hello World`. All programmers usually start with Hello World program. In the Special Key output in the console, you can easy make the output, let's look to the code:
 
 ```scala
 out : "Hello world!"
 ```
 
-out - this's keyword, after `:`, text will be, wich you need output in the console  пойдёт текст который нужно вывести в консоль.
+out - this's keyword, after `:`, text will be, wich you need output in the console
 
 : - this's colon, its name IOoperator, it use only when you work with output and input. `:` separates keyword and text.
 This we'll see in the console: `Hello world!`
