@@ -2,6 +2,7 @@
 * [Начало](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Начало)
 * [Сборка из исходников](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Сборка-из-исходников)
 * [Установка](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Установка)
+* [Командная строка SPK](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Командная-строка-SPK)
 * [Редактор кода](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Редактор-кода)
 * [Консольный вывод](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Консольный-вывод)
 * [Типы данных](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Типы-данных)
