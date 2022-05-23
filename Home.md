@@ -4,6 +4,7 @@
 * [Установка](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Установка)
 * [Командная строка SPK](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Командная-строка-SPK)
 * [Редактор кода](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Редактор-кода)
+* [Смена языка в SPK Coder](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Смена-языка-в-SPK-Coder)
 * [Консольный вывод](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Консольный-вывод)
 * [Типы данных](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Типы-данных)
 * [Создание переменных](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Создание-переменных)
