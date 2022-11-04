@@ -1,5 +1,8 @@
-## Руководство на Русском (in Russian)
+# Руководство на Русском (in Russian)
 * [Начало](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Начало)
+## Ядро и стандарт SPS
+* [Стандарт SPS](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Стандарт-SPS)
+## Основое
 * [Сборка из исходников](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Сборка-из-исходников)
 * [Установка](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Установка)
 * [Командная строка SPK](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Командная-строка-SPK)
@@ -23,7 +26,7 @@
 * [Основной функционал на момент SPS2](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Основной-функционал-на-момент-SPS2)
 * [Обработка ошибок](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Обработка-ошибок)
 * [Ссылка на функцию](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Ссылка-на-функцию)
-## Documentation in English
+# Documentation in English
 * [Start](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Start)
 * [Build from resources](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Build-from-resources)
 * [Install](https://github.com/TiM-SyStEm/Special-Key-SPS/wiki/Install)
