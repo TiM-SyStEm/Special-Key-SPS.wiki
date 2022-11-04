@@ -108,3 +108,21 @@ private char next() {...}
     private void addToken(TokenType type) {...}
     private void addToken(TokenType type, String text) {...}
 ```
+# TokenType
+Файл: lib/TokenType.java
+Перечисление всех токенов в спк.
+```java
+public enum TokenType {...}
+```
+# Statement
+Файл: ast/Statement.java
+
+```java
+public interface Statement {...}
+```
+Запуск процесса выполнения Statement в ядре SPK.
+```java
+void execute();
+```
+# Expressions
+Файл: lib/TokenType.java
