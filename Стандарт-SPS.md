@@ -124,5 +124,56 @@ public interface Statement {...}
 ```java
 void execute();
 ```
-# Expressions
-Файл: lib/TokenType.java
+# Expression
+Файл: ast/Expression.java
+```java
+public interface Expression {...}
+```
+Запуск выполнения выражения (Expression), результат возвращается в виде значения Value.
+```java
+Value eval();
+```
+# Value
+Файл: runtime/Value.java
+
+```java
+public interface Value {...}
+```
+Возвращает "чистый объект" у каждой реализации он свой, подробнее смотрите в самой реализции.
+```java
+Object raw();
+```
+Возвращает объект в виде целого числа, подробнее смотрите в самой реализации.
+```java
+int asInt();
+```
+Возвращает объект в виде булевого значения, подробнее смотрите в самой реализации.
+```java
+boolean asBool();
+```
+Возвращает объект в виде числа, подробнее смотрите в самой реализации.
+```java
+double asNumber();
+```
+Возвращает объект в виде строки если это возможно, подробнее смотрите в самой реализации.
+```java
+String asString();
+```
+# SPKException
+Файл: lib/SPKException.java
+
+```java
+public class SPKException extends RuntimeException {...}
+```
+Конструктор класса SPKException, где **type** это тип ошибки, а **text** это подробное описание.
+```java
+public SPKException(String type, String text) {...}
+```
+Возвращает тип ошибки.
+```java
+public String getType() {...}
+```
+Возвращает подробное описание ошибки.
+```java
+public String getText() {...}
+```
