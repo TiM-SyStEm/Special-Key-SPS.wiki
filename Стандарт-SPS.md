@@ -31,7 +31,7 @@ static {...}
 ```java
 private final String input;
 ```
-Длинна входной строки (изначально не инициализирована).
+Длина входной строки (изначально не инициализирована).
 ```java
 private final int length;
 ```
